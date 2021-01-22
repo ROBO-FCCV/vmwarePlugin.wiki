@@ -70,7 +70,7 @@ cp /FCV安装路径/tomcat_1/lib/commons-codec*.jar /home/guest/tomcat_vmware/in
 cp /FCV安装路径/tomcat_1/lib/Http11Protocol*.jar */home/guest/*tomcat_vmware/install_script
 ```
 
-<img src=".\note.png" align='left'  alt="img"  />
+<img src="https://github.com/ROBO-FCCV/vmwarePlugin/blob/6.0.2.SPC300_dev/image/note.png" align='left'  alt="img"  />
 
 “*/home/guest/*”为“tomcat_vmware”文件夹的示例上传路径，请根据实际情况替换。
 
@@ -127,7 +127,7 @@ sh /home/guest/tomcat_vmware/install.sh --port 18501
 
 步骤 1   打开浏览器，登录FCV平台。
 
-步骤 2   单击FCV平台首页右上角的![img](.\FCV_set.png)。
+步骤 2   单击FCV平台首页右上角的![img](https://github.com/ROBO-FCCV/vmwarePlugin/blob/6.0.2.SPC300_dev/image/FCV_set.png)。
 
 步骤 3   选择“系统管理 > 插件管理”，进入“插件管理”页面。
 
@@ -323,7 +323,7 @@ sh /opt/plugin/vmware_information_tool.sh port
 
  步骤 1   打开浏览器，登录FCV平台。
 
- 步骤 2   单击FCV平台首页右上角的![img](.\FCV_set.png)。
+ 步骤 2   单击FCV平台首页右上角的![img](https://github.com/ROBO-FCCV/vmwarePlugin/blob/6.0.2.SPC300_dev/image/FCV_set.png)。
 
 步骤 3    选择“系统管理 > 插件管理”，进入“插件管理”页面。查看“插件名称”列表中的插件状态是否是“离线”。
 

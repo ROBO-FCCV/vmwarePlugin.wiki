@@ -33,7 +33,7 @@ The following table lists the software packages required for installing the VMwa
 | :------------ | ------------- | ------------------------------------------------------------ |
 | VMware plugin | VMware-Plugin | [GitHub   website](https://github.com/ROBO-FCCV/vmwarePlugin) |
 
-<img src="https://github.com/ROBO-FCCV/vmwarePlugin/blob/8.0.RC2_dev/image/note_en.png" align='left'  alt="img" style="zoom: 33%;" />
+![](https://github.com/ROBO-FCCV/vmwarePlugin/blob/8.0.RC2_dev/image/note_en.png)
 
 You can obtain the VMware plugin installation package from [release](https://github.com/ROBO-FCCV/vmwarePlugin/releases) or by referring to [README](https://github.com/ROBO-FCCV/vmwarePlugin).
 
@@ -45,7 +45,7 @@ Obtain connection and upload tools that are used to log in to servers and upload
 
 - File upload tool: FileZilla FTP Client
 
-  <img src="https://github.com/ROBO-FCCV/vmwarePlugin/blob/8.0.RC2_dev/image/note_en.png" align='left'  alt="img" style="zoom: 33%;" />
+  ![](https://github.com/ROBO-FCCV/vmwarePlugin/blob/8.0.RC2_dev/image/note_en.png)
 
   When the script is executed, SSH sessions may disconnect due to timeout, thereby interrupting the deployment. Before the deployment, set parameters to keep alive SSH sessions. Take PuTTY as an example. Start PuTTY, choose **Connection**, and set the value of **Seconds between keepalives (0 to turn off)** to **60**.
 
@@ -129,7 +129,7 @@ sh /opt/sftp/robosftp/upload/tomcat_vmware/install.sh --port 18501
 
 **Step 4**   Wait until message "Installing the plugin succeeded" is displayed, indicating that the plugin is installed successfully.。
 
-<img src="https://github.com/ROBO-FCCV/vmwarePlugin/blob/8.0.RC2_dev/image/note_en.png" align='left'  alt="img" style="zoom: 33%;" />
+![](https://github.com/ROBO-FCCV/vmwarePlugin/blob/8.0.RC2_dev/image/note_en.png)
 
 After the VMware plugin is installed, a VMware user is added to the operating system for running the VMware plugin. The user belongs to the **plugin** and **robogrp** user groups and does not allow login.
 
@@ -139,7 +139,7 @@ After the VMware plugin is installed, a VMware user is added to the operating sy
 python /opt/plugin/vmware_plugin_001/tool/vmware_tool.py init
 ```
 
-<img src="https://github.com/ROBO-FCCV/vmwarePlugin/blob/8.0.RC2_dev/image/note_en.png" align='left'  alt="img" style="zoom: 33%;" />
+![](https://github.com/ROBO-FCCV/vmwarePlugin/blob/8.0.RC2_dev/image/note_en.png)
 
 **vmware_plugin_001** is an example of the plugin name. Replace it with the actual plugin name.
 
@@ -155,16 +155,16 @@ python /opt/plugin/vmware_plugin_001/tool/vmware_tool.py init
 
 **Step 4**   Click **Create**. The **Create Plugin** page is displayed. Enter the information.
 
-<img src="https://github.com/ROBO-FCCV/vmwarePlugin/blob/8.0.RC2_dev/image/verify_fig1_en.png " align='left' style="zoom:75%;" />
+![](https://github.com/ROBO-FCCV/vmwarePlugin/blob/8.0.RC2_dev/image/verify_fig1_en.png )
 
-<img src="https://github.com/ROBO-FCCV/vmwarePlugin/blob/8.0.RC2_dev/image/note_en.png" align='left'  alt="img" style="zoom: 33%;" />
+![](https://github.com/ROBO-FCCV/vmwarePlugin/blob/8.0.RC2_dev/image/note_en.png)
 
 -  **127.0.0.1** in the URL is a fixed address. **18501** is an example of the port number, and can be replaced with the actual value.
 - If you want to add multiple VMware plugins, create them for multiple times and set their actual port numbers.
 
 **Step 5**   Click **OK**. The **Plugin Management** page is displayed. Check whether the plugin information exists in the **Plugin Name** list.
 
-<img src="https://github.com/ROBO-FCCV/vmwarePlugin/blob/8.0.RC2_dev/image/verify_fig2_en.png" align='left' alt="img" style="zoom: 67%;" />
+![](https://github.com/ROBO-FCCV/vmwarePlugin/blob/8.0.RC2_dev/image/verify_fig2_en.png)
 
 -  If the plugin information exists and the status is **Normal**, the plugin is installed successfully.
 
@@ -174,7 +174,7 @@ python /opt/plugin/vmware_plugin_001/tool/vmware_tool.py init
 
 # 3 Configuring a Plug-in
 
-<img src="https://github.com/ROBO-FCCV/vmwarePlugin/blob/8.0.RC2_dev/image/note_en.png" align='left'  alt="img" style="zoom: 33%;" />
+![](https://github.com/ROBO-FCCV/vmwarePlugin/blob/8.0.RC2_dev/image/note_en.png)
 
 **vmware_plugin_001** in this chapter is an example of the plugin name. Replace it with the actual plugin name.
 
@@ -279,7 +279,7 @@ python /opt/plugin/vmware_plugin_001/tool/vmware_pass_update.py
 
 ## 4.1 Uninstalling Plugins
 
-<img src="https://github.com/ROBO-FCCV/vmwarePlugin/blob/8.0.RC2_dev/image/note_en.png" align='left'  alt="img" style="zoom: 33%;" />
+![](https://github.com/ROBO-FCCV/vmwarePlugin/blob/8.0.RC2_dev/image/note_en.png)
 
 **vmware_plugin_001** is an example of the plugin name. Replace it with the actual plugin name.
 
@@ -347,12 +347,12 @@ sh /opt/plugin/vmware_information_tool.sh port
 
  **Step 3**    Choose **System Management** > **Plugin Management** from the main menu. Check whether **Status** of the plugin is **Offline**.
 
-<img src="https://github.com/ROBO-FCCV/vmwarePlugin/blob/8.0.RC2_dev/image/verify_fig3_en.png" align='left' alt="img" style="zoom: 67%;" />
+![](https://github.com/ROBO-FCCV/vmwarePlugin/blob/8.0.RC2_dev/image/verify_fig3_en.png)
 
 -  If yes, the plugin is uninstalled successfully.
 - If no, the plugin fails to be uninstalled. Perform **4.1 Uninstalling Plugins** to uninstall the plugin again.
 
-<img src="https://github.com/ROBO-FCCV/vmwarePlugin/blob/8.0.RC2_dev/image/note_en.png" align='left'  alt="img" style="zoom: 33%;" />
+![](https://github.com/ROBO-FCCV/vmwarePlugin/blob/8.0.RC2_dev/image/note_en.png)
 
 After the plugin is uninstalled, the plugin information can be deleted on the **Plugin Management** page. However, the plugin function is unavailable whether the plugin information is deleted or not.
 
@@ -386,6 +386,6 @@ sh /opt/plugin/sbin/registry_cps.sh
 cps-monitor show
 ```
 
-<img src="https://github.com/ROBO-FCCV/vmwarePlugin/blob/8.0.RC2_dev/image/note_en.png" align='left'  alt="img" style="zoom: 33%;" />
+![](https://github.com/ROBO-FCCV/vmwarePlugin/blob/8.0.RC2_dev/image/note_en.png)
 
 If the plugin instance is displayed in the command output, the registration is successful.

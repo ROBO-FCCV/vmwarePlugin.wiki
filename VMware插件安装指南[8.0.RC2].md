@@ -150,6 +150,7 @@ python /opt/plugin/vmware_plugin_001/tool/vmware_tool.py init
 步骤 4   单击“创建”，进入“创建插件”页面。填写相关信息。
 
 ![](https://github.com/ROBO-FCCV/vmwarePlugin/blob/8.0.RC2_dev/image/verify_fig1.png)
+
 ![](https://github.com/ROBO-FCCV/vmwarePlugin/blob/8.0.RC2_dev/image/note.png)
 
 - URL中的“127.0.0.1”为固定地址。*18501*是示例的端口号，请根据实际情况填写。
@@ -383,4 +384,5 @@ cps-monitor show
 ```
 
 ![](https://github.com/ROBO-FCCV/vmwarePlugin/blob/8.0.RC2_dev/image/note.png)
+
 如果显示列表中有插件实例，则注册成功。

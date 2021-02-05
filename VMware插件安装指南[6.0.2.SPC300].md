@@ -30,7 +30,7 @@ FusionCube Center Vision 6.0及后续版本支持安装插件。用户可根据�
 | :--------- | ------------- | ------------------------------------------------------- |
 | VMware插件 | VMware-Plugin | [GitHub网址](https://github.com/ROBO-FCCV/vmwarePlugin) |
 
-<img src="https://github.com/ROBO-FCCV/vmwarePlugin/blob/6.0.2.SPC300_dev/image/note.png" align='left'  alt="img"  />
+![](https://github.com/ROBO-FCCV/vmwarePlugin/blob/6.0.2.SPC300_dev/image/note.png)
 
 VMware插件安装包可在[release](https://github.com/ROBO-FCCV/vmwarePlugin/releases)下直接获取，也可以参考[README](https://github.com/ROBO-FCCV/vmwarePlugin)编译打包后获取。
 
@@ -42,7 +42,7 @@ VMware插件安装包可在[release](https://github.com/ROBO-FCCV/vmwarePlugin/r
 
 - 文件上传工具：FileZilla FTP Client
 
-  <img src="https://github.com/ROBO-FCCV/vmwarePlugin/blob/6.0.2.SPC300_dev/image/note.png" align='left'  alt="img"  />
+  ![](https://github.com/ROBO-FCCV/vmwarePlugin/blob/6.0.2.SPC300_dev/image/note.png)
 
   脚本执行过程中，为防止SSH连接断开而使部署过程中断，部署前请先设置SSH防超时。以PuTTY为例说明SSH防超时的设置方法：启用PuTTY工具，选择“Connection”，将“Seconds between keepalives ( 0 to turn off )”的值设置为60。
 
@@ -70,7 +70,7 @@ cp /FCV安装路径/tomcat_1/lib/commons-codec*.jar /home/guest/tomcat_vmware/in
 cp /FCV安装路径/tomcat_1/lib/Http11Protocol*.jar */home/guest/*tomcat_vmware/install_script
 ```
 
-<img src="https://github.com/ROBO-FCCV/vmwarePlugin/blob/6.0.2.SPC300_dev/image/note.png" align='left'  alt="img"  />
+![](https://github.com/ROBO-FCCV/vmwarePlugin/blob/6.0.2.SPC300_dev/image/note.png)
 
 “*/home/guest/*”为“tomcat_vmware”文件夹的示例上传路径，请根据实际情况替换。
 
@@ -118,7 +118,7 @@ sh /home/guest/tomcat_vmware/install.sh --port 18501
 
 步骤 4   等待插件安装，待界面显示“Installing the plugin succeeded.”时，表示插件安装成功。
 
-<img src="https://github.com/ROBO-FCCV/vmwarePlugin/blob/6.0.2.SPC300_dev/image/note.png" align='left'  alt="img"  />
+![](https://github.com/ROBO-FCCV/vmwarePlugin/blob/6.0.2.SPC300_dev/image/note.png)
 
 - “*/home/guest/*”为“tomcat_vmware”文件夹的示例上传路径，请根据实际情况替换。
 - 安装VMware插件后，操作系统会增加一个vmware用户，用于运行VMware插件。该用户属于plugin和robogrp用户组，并且禁止登录。
@@ -133,9 +133,9 @@ sh /home/guest/tomcat_vmware/install.sh --port 18501
 
 步骤 4   单击“创建”，进入“创建插件”页面。填写相关信息。
 
-<img src="https://github.com/ROBO-FCCV/vmwarePlugin/blob/6.0.2.SPC300_dev/image/verify_fig1.png" align='left' style="zoom:75%;" />
+![](https://github.com/ROBO-FCCV/vmwarePlugin/blob/6.0.2.SPC300_dev/image/verify_fig1.png)
 
-<img src="https://github.com/ROBO-FCCV/vmwarePlugin/blob/6.0.2.SPC300_dev/image/note.png" align='left'  alt="img"  />
+![](https://github.com/ROBO-FCCV/vmwarePlugin/blob/6.0.2.SPC300_dev/image/note.png)
 
 - URL中的“127.0.0.1”为固定地址。*18501*是示例的端口号，请根据实际情况填写。
 
@@ -143,7 +143,7 @@ sh /home/guest/tomcat_vmware/install.sh --port 18501
 
 步骤 5   单击“确定”，进入“插件管理”页面。查看“插件名称”列表中是否存在当前插件信息。
 
-<img src="https://github.com/ROBO-FCCV/vmwarePlugin/blob/6.0.2.SPC300_dev/image/verify_fig2.png" align='left' alt="img" style="zoom: 67%;" />
+![](https://github.com/ROBO-FCCV/vmwarePlugin/blob/6.0.2.SPC300_dev/image/verify_fig2.png)
 
 - 存在该插件的信息，且插件状态是“正常”，表示安装插件成功。
 
@@ -153,7 +153,7 @@ sh /home/guest/tomcat_vmware/install.sh --port 18501
 
 # 3 配置插件
 
-<img src="https://github.com/ROBO-FCCV/vmwarePlugin/blob/6.0.2.SPC300_dev/image/note.png" align='left'  alt="img"  />
+![](https://github.com/ROBO-FCCV/vmwarePlugin/blob/6.0.2.SPC300_dev/image/note.png)
 
 此章节中的"*vmware_plugin_001*"为示例的插件名称，请根据实际情况替换。
 
@@ -259,7 +259,7 @@ bash /opt/plugin/sbin/replace_certs.sh
 
 ## 4.1 卸载插件
 
-<img src="https://github.com/ROBO-FCCV/vmwarePlugin/blob/6.0.2.SPC300_dev/image/note.png" align='left'  alt="img"  />
+![](https://github.com/ROBO-FCCV/vmwarePlugin/blob/6.0.2.SPC300_dev/image/note.png)
 
 "*vmware_plugin_001*"为示例的插件名称，请根据实际情况替换。
 
@@ -327,13 +327,13 @@ sh /opt/plugin/vmware_information_tool.sh port
 
 步骤 3    选择“系统管理 > 插件管理”，进入“插件管理”页面。查看“插件名称”列表中的插件状态是否是“离线”。
 
-<img src="https://github.com/ROBO-FCCV/vmwarePlugin/blob/6.0.2.SPC300_dev/image/verify_fig3.png" align='left' alt="img" style="zoom: 67%;" />
+![](https://github.com/ROBO-FCCV/vmwarePlugin/blob/6.0.2.SPC300_dev/image/verify_fig3.png)
 
 - 是，表示卸载插件成功。
 
 - 否，表示卸载插件失败，请执行**4.1 卸载插件**，重新卸载插件。
 
-<img src="https://github.com/ROBO-FCCV/vmwarePlugin/blob/6.0.2.SPC300_dev/image/note.png" align='left'  alt="img"  />
+![](https://github.com/ROBO-FCCV/vmwarePlugin/blob/6.0.2.SPC300_dev/image/note.png)
 
 卸载插件后，可在“插件管理”页面，删除该插件信息。删除或不删除插件信息，插件功能都不可用。
 
@@ -367,6 +367,6 @@ sh /opt/plugin/sbin/registry_cps.sh
 cps-monitor show
 ```
 
-<img src="https://github.com/ROBO-FCCV/vmwarePlugin/blob/6.0.2.SPC300_dev/image/note.png" align='left'  alt="img"  />
+![](https://github.com/ROBO-FCCV/vmwarePlugin/blob/6.0.2.SPC300_dev/image/note.png)
 
 如果显示列表中有插件实例，则注册成功。

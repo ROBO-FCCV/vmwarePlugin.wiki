@@ -83,6 +83,7 @@ cp /FCV installation path/tomcat_1/lib/commons-codec*.jar /opt/sftp/robosftp/upl
 cp /FCV installation path/tomcat_1/lib/Http11Protocol*.jar /opt/sftp/robosftp/upload/tomcat_vmware/install_script
 ```
 
+Step 6 copy the KMC file and kmc-jni-3.0.0.spc005.b002-release.jar in the Lib directory of any Tomcat service on the environment, for example: / FCV installation path / Tomcat_ 1 / webapps / dfxmgt / WEB-INF / lib / kmc-jni-3.0.0.spc005.b002-release.jar add it to the war package of software / WEB-INF / lib, or execute the replacement / installation directory after installation / Tomcat / webapps / WEB-INF / lib / kmc-jni-3.0.0.spc005.b002-release.jar
 
 
 ## 2.4 Installing the Plugin
